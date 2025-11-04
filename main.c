@@ -1,3 +1,5 @@
-#include <stdio.h> 
-int main(){printf("Hello from main branch - different!\n");
-return 0;} 
+#include <stdio.h>
+int main(){
+    printf("Hello — merged version\n");
+    return 0;
+}
